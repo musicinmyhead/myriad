@@ -1,0 +1,21 @@
+{
+  "include": ["src/**/*.ts"], 
+  "exclude": ["**/dist", "**/node_modules"],
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "lib": ["ESNext"],
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "sourceMap": true,
+    "declaration": true,
+    "removeComments": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "useUnknownInCatchVariables": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": "./src"
+  }
+}

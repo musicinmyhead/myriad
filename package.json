@@ -1,0 +1,21 @@
+{
+  "name": "@myriad/monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A myriad of self-hosted resources for managing role-playing campaigns.",
+  "main": "index.js",
+  "scripts": {
+    "front": "pnpm --filter frontend",
+    "back": "pnpm --filter backend",
+    "shared": "pnpm --filter shared",
+    "clean": "rm -rf node_modules **/node_modules **/dist"
+  },
+  "keywords": ["rpg", "character sheet", "scenario manager", "map builder", "map manager", "dnd", "d&d", "self-hosted"],
+  "author": "Paul Purvis <musicinmyhead@gmail.com>",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": "^24.15.0",
+    "pnpm": "^10.33.2"
+  },
+  "packageManager": "pnpm@10.33.2"
+}

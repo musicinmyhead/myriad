@@ -1,0 +1,9 @@
+---
+packages:
+  - "shared"
+  - "frontend"
+  - "backend"
+allowBuilds:
+  esbuild: true
+hoistWorkspacePackages: true
+minimumReleaseAge: 10080 # one week before we accept new package versions

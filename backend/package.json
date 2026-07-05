@@ -1,0 +1,39 @@
+{
+  "name": "@myriad/backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend server for myriad. (temporarily private to prevent early publishing)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Paul Purvis <musicinmyhead@gmail.com>",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@10.33.2",
+  "dependencies": {
+    "@myriad/shared": "workspace:*",
+    "axios": "^1.17.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "validator": "^13.15.35"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/express-serve-static-core": "^5.1.1",
+    "@types/express-session": "^1.19.0",
+    "@types/node": "^25.9.3",
+    "@types/supertest": "^7.2.0",
+    "@types/validator": "^13.15.10",
+    "@vitest/coverage-v8": "^4.1.8",
+    "esbuild": "^0.28.1",
+    "prettier": "^3.8.4",
+    "supertest": "^7.2.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
